@@ -73,3 +73,10 @@ To run the automated test suite:
 python manage.py test festival
 
 ```
+
+Tests are organized by registration, check-in, forms, and views in
+`festival/tests/`. To run one module, for example:
+
+```
+python manage.py test festival.tests.test_event_registration
+```
