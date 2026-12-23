@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "a6d01f68fee73cf6c09b2d641577e5790d8472b314e53a865e4da80857000bab"
+            "sha256": "42fa9772f55d1f3db2d6cf5ab84fe1836f63a4f9400be6e7fb6a3d9c798da6e6"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -396,12 +396,12 @@
         },
         "django": {
             "hashes": [
-                "sha256:12498cc3cb8bc8038539fef9e90e95f507502436c1f0c3a673411324fa675d14",
-                "sha256:2cc2fc7d1708ada170ddd6c99f35cc25db664f165d3794bc7723f46b2f8c8984"
+                "sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef",
+                "sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.8'",
-            "version": "==4.2.9"
+            "markers": "python_version >= '3.12'",
+            "version": "==6.1.4"
         },
         "django-browser-reload": {
             "hashes": [
