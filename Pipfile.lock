@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "6522652b5baee926b507aee289f43c33b2db92264f573b0fa1b85dd2911184ad"
+            "sha256": "181fd45b884f10a5c6a0126ef3cf85de3e15df6b4a80690d2936a88bf3228a01"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -378,12 +378,12 @@
         },
         "crispy-bootstrap5": {
             "hashes": [
-                "sha256:0745a67199619149b7feca87dab7a45664876ed50fb582b38fd2aeb3f8a8d869",
-                "sha256:f3ff1ef5cb379fe80b1b02e245008f276444098a4bdb8d855bed84c623798a85"
+                "sha256:3867e320920a6ef156e94f9e0f06a80344c453e1b3bd96cd9dc0522ae9e9afb8",
+                "sha256:7d1fa40c6faf472e30e85c72551a3d2c9eedbf0abfff920683315e4e6f670f2b"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.7'",
-            "version": "==0.7"
+            "markers": "python_version >= '3.8'",
+            "version": "==2024.2"
         },
         "cssselect2": {
             "hashes": [
