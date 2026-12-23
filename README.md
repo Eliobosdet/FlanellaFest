@@ -7,7 +7,7 @@ Instagram: https://www.instagram.com/flanellafest/
 
 ## Technology Stack
 
-* Python 3.12
+* Python 3.13
 
 * Django 4.2
 
@@ -19,7 +19,7 @@ Instagram: https://www.instagram.com/flanellafest/
 
 ## Prerequisites
 
-* Python 3.12 or higher
+* Python 3.13 (required by Pipenv)
 
 * Pipenv or venv
 
