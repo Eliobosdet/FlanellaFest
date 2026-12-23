@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "2d04a8dadc71d887495fcc4992dcd22c7cb7504695380c92549d7fefaf6150c5"
+            "sha256": "a6d01f68fee73cf6c09b2d641577e5790d8472b314e53a865e4da80857000bab"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -670,12 +670,12 @@
         },
         "qrcode": {
             "hashes": [
-                "sha256:581dca7a029bcb2deef5d01068e39093e80ef00b4a61098a2182eac59d01643a",
-                "sha256:9dd969454827e127dbd93696b20747239e6d540e082937c90f14ac95b30f5845"
+                "sha256:1cfeaea9b4412af65ed8a9975473e892d00e6e2fee81fa1ba2d4c6e75a103760",
+                "sha256:2676ce398e63997f1b56398940dd7371188de4953c6443f42f4d039f17a0f905"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.7'",
-            "version": "==7.4.2"
+            "markers": "python_version >= '3.10'",
+            "version": "==8.3.1"
         },
         "reportlab": {
             "hashes": [
