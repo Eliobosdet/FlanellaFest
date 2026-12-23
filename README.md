@@ -7,7 +7,7 @@ Instagram: https://www.instagram.com/flanellafest/
 
 ## Technology Stack
 
-* Python 3.12
+* Python 3.13
 
 * Django 4.2
 
@@ -19,7 +19,7 @@ Instagram: https://www.instagram.com/flanellafest/
 
 ## Prerequisites
 
-* Python 3.12 or higher
+* Python 3.13 (required by Pipenv)
 
 * Pipenv or venv
 
@@ -72,4 +72,11 @@ To run the automated test suite:
 ```
 python manage.py test festival
 
+```
+
+Tests are organized by registration, check-in, forms, and views in
+`festival/tests/`. To run one module, for example:
+
+```
+python manage.py test festival.tests.test_event_registration
 ```
