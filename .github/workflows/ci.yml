@@ -1,0 +1,26 @@
+name: CI - Pipenv Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pipenv
+        run: pip install --upgrade pipenv
+
+      - name: Sync dependencies from Pipfile.lock
+        run: pipenv sync --dev
+
+      - name: Run tests
+        run: pipenv run python manage.py test
