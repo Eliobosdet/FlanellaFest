@@ -10,23 +10,29 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
+from django.core.management.utils import get_random_secret_key
 from pathlib import Path
 import os
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# Default is True for Local development, should be False in production
+DEBUG = os.environ.get("DEBUG", "True").lower() in ("1", "true", "yes")
+
+SECRET_KEY = os.environ.get("SECRET_KEY")
+if DEBUG:
+    # Chiave effimera in memoria per chi clona e avvia in locale
+    SECRET_KEY = get_random_secret_key()
+else:
+    raise RuntimeError("SECRET_KEY must be set when DEBUG is False.")
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.getenv('SECRET_KEY')
 STRIPE_PUBLIC_KEY = os.getenv('STRIPE_PUBLIC_KEY')
 STRIPE_SECRET_KEY = os.getenv('STRIPE_SECRET_KEY')
 STRIPE_WEBHOOK_SECRET = os.getenv('STRIPE_WEBHOOK_SECRET')
-
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = os.getenv('DEBUG', 'False') == 'True'
 
 if DEBUG:
     ALLOWED_HOSTS = ['*']  # In modalità DEBUG, consenti tutte le origini
